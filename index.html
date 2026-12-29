@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caio Oliveira e Silva | Sistemas sob medida e análise econômica</title>
+<meta name="description" content="Sistemas sob medida, automação com IA e análise econômica para empresas. Conheça 14 sistemas construídos por Caio Oliveira e Silva, de Ilhéus (BA).">
+<meta property="og:title" content="Caio Oliveira e Silva | Sistemas sob medida e análise econômica">
+<meta property="og:description" content="14 sistemas construídos em 2026: de comanda de bar a painel de comércio exterior. Veja, toque e experimente.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://miguimc.github.io/portfolio/">
+<meta property="og:image" content="https://miguimc.github.io/portfolio/img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C1218">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="nome" href="#inicio">Caio Oliveira e Silva</a>
+  <nav aria-label="Seções">
+    <a href="#projetos">Projetos</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#sobre">Sobre</a>
+    <a class="nav-contato" href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<!-- Abertura -->
+<section class="abertura" id="inicio">
+  <div class="promessa">
+    <h1>Eu construo o sistema que falta no seu negócio.</h1>
+    <p>Sou Caio, de Ilhéus, na Bahia. Junto programação com IA e análise econômica. Em 2026 construí 14 sistemas, e eles estão todos aqui embaixo.</p>
+    <div class="acoes">
+      <a class="botao" href="#contato">Conversar sobre o meu negócio</a>
+      <button class="botao vazado" id="tocar" type="button" aria-pressed="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M5 3l12 7-12 7z"/><path class="i-stop" d="M4 4h12v12H4z"/></svg>
+        <span>Ouvir os projetos</span>
+      </button>
+    </div>
+  </div>
+
+  <a class="monitor" id="monitor" href="#casa-cheia">
+    <span class="monitor-tela"><img id="m-img" src="img/casa-salao.webp" width="1600" height="1000" alt=""></span>
+    <span class="monitor-texto" aria-live="polite"><strong id="m-nome">Casa Cheia</strong> <span id="m-frase"></span></span>
+  </a>
+
+  <div class="arranjo" id="arranjo" role="group" aria-label="Os 14 sistemas, separados por área">
+    <div class="agulha" id="agulha" aria-hidden="true"></div>
+  </div>
+  <p class="nota-arranjo">Cada bloco é um sistema. Quanto mais largo, mais código ele tem. Escolha um para ver a tela.</p>
+</section>
+
+<!-- Diagnóstico -->
+<section class="polpa" id="problemas">
+  <div class="miolo diag">
+    <h2>O que está tomando o seu tempo?</h2>
+    <div class="diag-lista" role="tablist" aria-label="Problemas comuns" id="diag-lista"></div>
+    <div class="diag-resposta" role="tabpanel" id="diag-resposta" tabindex="0"></div>
+  </div>
+</section>
+
+<!-- Casa Cheia -->
+<section class="ouro" id="casa-cheia">
+  <span class="ancora" id="projetos"></span>
+  <div class="miolo">
+    <div class="cabeca">
+      <h2>Casa Cheia</h2>
+      <p>Sistema para bar e restaurante. O pedido sai do celular do garçom, aparece na cozinha e entra na conta certa. Continua funcionando quando a internet cai.</p>
+    </div>
+    <div class="passos" role="tablist" aria-label="Caminho do pedido" id="cc-passos"></div>
+    <figure class="palco">
+      <img id="cc-img" src="img/casa-salao.webp" width="1600" height="1000" alt="Mapa de mesas do Casa Cheia" loading="lazy">
+      <figcaption id="cc-leg"></figcaption>
+    </figure>
+    <div class="conta">
+      <div>
+        <h3>Experimente: divida a conta da mesa 5</h3>
+        <p>São R$ 443,30. Nem sempre a divisão é exata, e o sistema acerta os centavos sozinho.</p>
+        <div class="contador">
+          <button type="button" id="menos" aria-label="Tirar uma pessoa"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9h14v2H3z"/></svg></button>
+          <output id="pessoas">8 pessoas</output>
+          <button type="button" id="mais" aria-label="Somar uma pessoa"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3h2v6h6v2h-6v6H9v-6H3V9h6z"/></svg></button>
+        </div>
+      </div>
+      <div class="comanda" aria-live="polite"><ul id="partes"></ul><p id="fecha"></p></div>
+    </div>
+    <p class="situacao">Demonstração completa, funcionando. “Bar da Colina” e os valores são fictícios.</p>
+  </div>
+</section>
+
+<!-- Prateleira Cheia -->
+<section class="folha" id="prateleira-cheia">
+  <div class="miolo prat">
+    <div class="prat-texto">
+      <h2>Prateleira Cheia</h2>
+      <p>Controle de estoque para mercado de bairro, sem planilha. O dono fala como já fala, e o sistema anota, faz a conta e avisa a hora de pedir. Ele aprende quantos dias cada fornecedor demora.</p>
+      <h3>Experimente: fale com o estoque</h3>
+      <div class="frases" id="frases"></div>
+      <ul class="estoque" id="estoque" aria-label="Estoque de exemplo"></ul>
+      <p class="situacao">Demonstração funcionando, com produtos de exemplo.</p>
+    </div>
+    <div class="fone conversa">
+      <div class="fone-topo">Estoque do mercado</div>
+      <div class="baloes" id="baloes" role="log" aria-live="polite"></div>
+    </div>
+    <div class="fone fone-img"><img src="img/prat-cel.webp" width="640" height="1385" loading="lazy" alt="Tela de pedidos: lista pronta por fornecedor, com a quantidade de cada item"></div>
+  </div>
+</section>
+
+<!-- CareerMatch e Praça -->
+<section class="noite" id="careermatch">
+  <div class="miolo">
+    <div class="cm">
+      <div class="cm-texto">
+        <h2>4,1 milhões de empresas, prontas para filtrar.</h2>
+        <p>O <strong>CareerMatch</strong> junta os dados abertos da Receita Federal sobre as empresas ativas da Bahia e de Minas. Filtra por cidade, ramo e porte, e ajuda a preparar uma proposta para cada empresa. Também adapta currículo e treina entrevista.</p>
+        <p class="situacao">Em uso por mim, com versão instalável em teste. Inscrito no Edital UESC 174/2026.</p>
+      </div>
+      <img class="cm-a" src="img/cm-exemplo.webp" width="1400" height="1066" loading="lazy" alt="Exemplo de painel criado para uma proposta do setor de cacau">
+      <p class="legenda cm-leg">Exemplo visual que acompanha uma proposta. Dados fictícios.</p>
+    </div>
+    <div class="praca" id="praca">
+      <img src="img/praca.webp" width="794" height="1123" loading="lazy" alt="Folder do Praça com mapa de concorrentes, números do mercado e a oportunidade encontrada">
+      <div>
+        <h2>Praça</h2>
+        <p>Diagnóstico de mercado para um negócio e um endereço. Cruza Receita Federal, IBGE e Google Maps e entrega relatório, folder e vídeo.</p>
+        <p>No caso de demonstração, um restaurante em Ilhéus, ele contou 451 restaurantes na cidade e R$ 18,4 milhões por mês gastos com refeição fora de casa. E achou uma brecha: só 1 de 17 vizinhos abria antes das 8h.</p>
+        <p class="situacao">O programa recusa qualquer número que não esteja na base ou numa conta declarada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Resultados -->
+<section class="coral" id="resultados">
+  <div class="miolo">
+    <div class="cabeca" id="traduzindo">
+      <h2>118 mil visualizações em dois meses, começando do zero.</h2>
+      <p>O <strong>Traduzindo Economês</strong> explica economia com desenho animado no Instagram e no YouTube. O painel que construí produz, agenda, publica e mede. Eu aprovo cada vídeo antes de sair.</p>
+    </div>
+    <div class="grafico-reels">
+      <p class="leitura" id="r-leitura" aria-live="polite"></p>
+      <div class="barras" id="reels" role="img" aria-label="Visualizações de cada publicação no Instagram desde 1º de novembro de 2026. A maior teve 3.205."></div>
+      <p class="legenda">Visualizações orgânicas de cada publicação no Instagram: 75,8 mil de 1º de novembro a 29 de dezembro de 2026. No YouTube foram mais 43,1 mil até 26 de dezembro.</p>
+    </div>
+    <div class="capas" tabindex="0" role="region" aria-label="Capas de vídeos">
+      <img src="img/te-1.webp" width="560" height="996" loading="lazy" alt="Capa: Vão taxar meu Pix? Não!">
+      <img src="img/te-2.webp" width="560" height="996" loading="lazy" alt="Capa: Papai Noel existe e traz R$ 399 bilhões">
+      <img src="img/te-3.webp" width="560" height="996" loading="lazy" alt="Capa: R$ 5 mil pagava 6,3% de imposto de renda; milionário, 4,6%">
+      <img src="img/te-4.webp" width="560" height="996" loading="lazy" alt="Capa: O cigarro custa ao SUS 7 vezes o imposto federal que paga">
+      <img src="img/te-5.webp" width="560" height="996" loading="lazy" alt="Capa: Quem decide quanto custa a sua dívida?">
+    </div>
+    <div class="dupla">
+      <article id="miguxo">
+        <img src="img/miguxo.webp" width="1500" height="938" loading="lazy" alt="Página de ofertas do Miguxo">
+        <h3>Miguxo</h3>
+        <p>Canal de ofertas que compara o preço de hoje com o histórico que ele mesmo coleta. Em menos de três semanas registrou 25 mil preços de 2.651 produtos e fez 70 publicações. A primeira venda veio 11 dias depois do início.</p>
+        <p class="situacao">No ar.</p>
+      </article>
+      <article id="painel-linkedin">
+        <img src="img/linkedin.webp" width="800" height="1000" loading="lazy" alt="Infográfico sobre o acordo Mercosul-União Europeia: exportação de mel subiu 367%">
+        <h3>Painel LinkedIn</h3>
+        <p>Da ideia ao post: texto, infográfico, vídeo, agenda e publicação. Conteúdo sobre economia e negócios só passa com a fonte informada.</p>
+        <p class="situacao">Em uso.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Dados -->
+<section class="mar" id="dados">
+  <div class="miolo">
+    <div class="cabeca">
+      <h2>29 anos do comércio exterior da Bahia, em um gráfico que responde.</h2>
+      <p>É o meu trabalho de conclusão de curso na UESC: nota 10, com recomendação da banca para publicar. O mesmo método serve para medir de quantos clientes, produtos ou fornecedores uma empresa depende.</p>
+    </div>
+    <div class="abas" role="tablist" aria-label="O que ver no gráfico" id="g-abas"></div>
+    <div class="grafico">
+      <svg id="g" viewBox="0 0 1000 420" role="img" aria-labelledby="g-resumo"></svg>
+      <div class="g-lado"><p class="g-ano" id="g-ano"></p><ul id="g-valores"></ul></div>
+      <label class="g-regua"><span>Ano</span><input id="g-range" type="range" min="0" max="28" value="28"></label>
+    </div>
+    <p class="g-resumo" id="g-resumo"></p>
+    <p class="legenda">Fonte: Comex Stat (MDIC), 1997 a 2025, tratado em R. Elaboração própria. <a href="https://github.com/MiguimC/radar-comex-bahia" target="_blank" rel="noopener">Ver o código no GitHub</a></p>
+    <div class="dupla larga">
+      <article id="observatorio">
+        <img src="img/obs.webp" width="1600" height="1000" loading="lazy" alt="Observatório: página do Copom com a Selic e a inflação">
+        <h3>Observatório</h3>
+        <p>Juros, inflação, câmbio, bolsa e balanços de empresas em um lugar só. Cada número leva à fonte oficial.</p>
+        <p class="situacao">Pronto, ainda não publicado.</p>
+      </article>
+      <article id="contrafactual">
+        <img src="img/contra.webp" width="1600" height="1000" loading="lazy" alt="Contrafactual: mapa do Brasil com decisões de governo ao lado">
+        <h3>Contrafactual</h3>
+        <p>Simulador de políticas econômicas em forma de telejornal. Você decide a medida e acompanha 20 anos de efeitos, estado por estado.</p>
+        <p class="situacao">Pronto. É simulação, não previsão.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Pessoas e música -->
+<section class="polpa" id="mais">
+  <div class="miolo">
+    <h2>Também construo para gente.</h2>
+    <div class="ord" id="ordinho">
+      <div class="ord-fones">
+        <div class="fone"><img id="ord-img" src="img/ordinho-agenda.webp" width="640" height="1385" loading="lazy" alt="Ordinho no estilo Agenda"></div>
+      </div>
+      <div>
+        <h3>Ordinho</h3>
+        <p>Finanças pessoais no Android e no computador, para quem não gosta de planilha. Lê o aviso do cartão e pergunta se quer anotar. Os dados vão cifrados para a nuvem.</p>
+        <p>O mesmo aplicativo tem três jeitos. Escolha um:</p>
+        <div class="abas claras" role="tablist" aria-label="Estilos do Ordinho" id="ord-abas"></div>
+        <p class="situacao">Em uso no meu celular. A tela mostra dados de exemplo.</p>
+      </div>
+    </div>
+  </div>
+  <div class="trilho" tabindex="0" role="region" aria-label="Outros sistemas">
+    <article id="sintonia">
+      <img src="img/sintonia.webp" width="1500" height="920" loading="lazy" alt="Sintonia: batida em montagem, com o assistente explicando cada escolha">
+      <h3>Sintonia</h3>
+      <p>Estúdio de música para Windows, com motor de áudio em C++ e um assistente que ensina enquanto produz.</p>
+      <p class="situacao">Em uso pessoal.</p>
+    </article>
+    <article id="sinapse">
+      <img src="img/sinapse.webp" width="1059" height="1197" loading="lazy" alt="Sinapse: cérebro de fios coloridos, um por fonte de dados">
+      <h3>Sinapse</h3>
+      <p>Agentes de IA debatem teses de investimento, e o placar registra quem acertou.</p>
+      <p class="situacao">Em fase de teste. É estudo, não recomendação.</p>
+    </article>
+    <article id="concurseiro-raiz">
+      <img src="img/conc.webp" width="1500" height="938" loading="lazy" alt="Concurseiro Raiz: lista de concursos">
+      <h3>Concurseiro Raiz</h3>
+      <p>Lê o edital, monta o plano do dia e marca as revisões. O aluno abre e estuda.</p>
+      <p class="situacao">Plataforma pronta, conteúdo em produção.</p>
+    </article>
+    <article id="fonoteca">
+      <img src="img/fono.webp" width="1500" height="938" loading="lazy" alt="Fonoteca: prateleira de discos clássicos">
+      <h3>Fonoteca</h3>
+      <p>Estante de discos que escuta a música e mostra ritmo, tom e acordes.</p>
+      <p class="situacao">Protótipo funcionando.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Como trabalho -->
+<section class="noite" id="como">
+  <div class="miolo como">
+    <h2>Você vê funcionando antes de fechar.</h2>
+    <ol>
+      <li><h3>Conversa</h3><p>Você me conta a rotina. Eu procuro o ponto em que se perde tempo ou dinheiro.</p></li>
+      <li><h3>Demonstração</h3><p>Monto uma versão que abre e funciona, com exemplos do seu ramo.</p></li>
+      <li><h3>Ajuste</h3><p>Você usa, critica e pede mudança. O sistema se adapta à sua equipe.</p></li>
+      <li><h3>Entrega</h3><p>Instalo, ensino a usar e acompanho os primeiros dias.</p></li>
+    </ol>
+    <p class="metodo">Programo com inteligência artificial como ferramenta, e por isso entrego rápido. A decisão, a conferência dos números e a responsabilidade são minhas.</p>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section class="lilas" id="sobre">
+  <div class="miolo sobre">
+    <img src="img/caio.webp" width="432" height="540" loading="lazy" alt="Caio Oliveira e Silva sorrindo">
+    <div>
+      <h2>Negociação, economia e código na mesma cabeça.</h2>
+      <p>Estudei Línguas Estrangeiras Aplicadas às Negociações Internacionais na UESC. Foi ali que aprendi a olhar um negócio por fora: o mercado, a concorrência, o câmbio, a conversa em outra língua.</p>
+      <p>A programação veio para resolver o que eu via por dentro: gente boa perdendo o dia em tarefa repetida. Hoje faço estágio no programa de pós-graduação em Economia Regional e Políticas Públicas da UESC, onde também automatizei parte da rotina.</p>
+      <p>Fora do trabalho, produzo música. Por isso a página toca.</p>
+      <dl class="linguas">
+        <div><dt>Português</dt><dd>nativo</dd></div>
+        <div><dt>English</dt><dd>fluente</dd></div>
+        <div><dt>Español</dt><dd>avançado</dd></div>
+        <div><dt>Français</dt><dd>intermediário</dd></div>
+        <div><dt lang="zh">中文</dt><dd>básico</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- Contato -->
+<section class="ouro contato" id="contato">
+  <div class="miolo">
+    <h2>Qual parte do seu dia deveria se resolver sozinha?</h2>
+    <p>Me conte em duas linhas. A primeira conversa é sem compromisso.</p>
+    <div class="acoes">
+      <a class="botao escuro" href="https://wa.me/5532991848681?text=Oi%2C%20Caio!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="botao vazado-escuro" href="mailto:caiomiguim@gmail.com?subject=Vi%20o%20seu%20portf%C3%B3lio">Mandar um e-mail</a>
+      <a class="botao vazado-escuro" href="https://www.linkedin.com/in/caiooliveiraesilva" target="_blank" rel="noopener">Ver o LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Caio Oliveira e Silva, Ilhéus (BA). Números conferidos em 29 de dezembro de 2026. As telas são dos próprios sistemas.</p>
+  <p>Música feita para esta página, com o piano <a href="https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html" target="_blank" rel="noopener">Salamander</a>, de Alexander Holm (<a href="https://creativecommons.org/licenses/by/3.0/deed.pt-br" target="_blank" rel="noopener">CC BY 3.0</a>).</p>
+</footer>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
